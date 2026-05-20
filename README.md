@@ -51,7 +51,9 @@ const handleLoginSuccess = async (credentialResponse) => {
   } catch (err) {
     console.error("Login failed:", err);
   }
-}; 
+};
+
+```
 
 
 ## 🔑 Backend Example
@@ -88,6 +90,7 @@ app.post("/auth/google", async (req, res) => {
   }
 });
 
+```
 
 
 
