@@ -58,7 +58,7 @@ const handleLoginSuccess = async (credentialResponse) => {
 
 ## 🔑 Backend Example
 
-### 1. Verify Token
+### Verify Token
 
 ```js
 const { OAuth2Client } = require("google-auth-library");
